@@ -1,0 +1,221 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Adriatic Watch</title>
+  <meta name="description" content="A look at Adriatic Watch. Three boats, a career from 1940 to 1945, and the Adriatic from Venice to the strait.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 32'%3E%3Crect fill='%23091419' width='64' height='32'/%3E%3Cpath fill='%23ffca76' d='M2 16Q8 12 28 11l2-6h8l2 6q14 1 22 4l4-5v10l-4-3q-8 4-28 3Q6 20 2 16z'/%3E%3C/svg%3E">
+  <style>
+    :root {
+      --bg: #091419;
+      --ink: #f2ecda;
+      --gold: #ffca76;
+      --mut: #9eafb1;
+      --line: #aa9566;
+      --panel: #101e26;
+    }
+    * { box-sizing: border-box; }
+    html { background: var(--bg); }
+    body {
+      margin: 0;
+      color: var(--ink);
+      background: var(--bg);
+      font-family: "IBM Plex Mono", ui-monospace, monospace;
+      font-size: 14px;
+      line-height: 1.55;
+    }
+    .wrap { max-width: 1080px; margin: 0 auto; padding: 42px 22px 80px; }
+    header { max-width: 40rem; }
+    .kicker {
+      margin: 0 0 14px;
+      color: #ecd09c;
+      letter-spacing: 0.24em;
+      text-transform: uppercase;
+      font-size: 12px;
+    }
+    .kicker::before {
+      content: "";
+      display: inline-block;
+      width: 42px;
+      height: 1px;
+      margin-right: 14px;
+      background: #d7ac6c;
+      vertical-align: middle;
+    }
+    h1 {
+      margin: 0;
+      font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+      font-weight: 600;
+      font-size: clamp(64px, 12vw, 112px);
+      line-height: 0.84;
+      letter-spacing: 0.02em;
+      text-transform: uppercase;
+    }
+    h1 em {
+      display: block;
+      color: var(--gold);
+      font-style: normal;
+    }
+    .deck {
+      margin: 22px 0 0;
+      max-width: 36em;
+      color: var(--mut);
+      font-size: 15px;
+    }
+    figure { margin: 28px 0 0; }
+    img, video {
+      display: block;
+      width: 100%;
+      height: auto;
+      background: #041018;
+      border: 1px solid #ffffff18;
+    }
+    figcaption, .note {
+      margin: 8px 0 0;
+      color: var(--mut);
+      font-size: 12px;
+      letter-spacing: 0.02em;
+    }
+    h2 {
+      margin: 48px 0 8px;
+      color: var(--gold);
+      font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+      font-weight: 600;
+      font-size: 28px;
+      letter-spacing: 0.12em;
+      text-transform: uppercase;
+    }
+    .boats {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 12px;
+      margin-top: 16px;
+    }
+    .boats article {
+      padding: 16px 16px 14px;
+      background: var(--panel);
+      border: 1px solid #ffffff22;
+      border-top: 2px solid var(--line);
+    }
+    .boats h3 {
+      margin: 0 0 8px;
+      font-family: "Barlow Condensed", "Arial Narrow", sans-serif;
+      font-weight: 600;
+      font-size: 26px;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+    }
+    .boats p { margin: 0; color: var(--mut); font-size: 12px; }
+    .stills {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 22px 16px;
+      margin-top: 8px;
+    }
+    .stills figure { margin: 0; }
+    .wide { grid-column: 1 / -1; }
+    footer {
+      margin-top: 48px;
+      padding-top: 16px;
+      border-top: 1px solid #ffffff18;
+      color: var(--mut);
+      font-size: 12px;
+    }
+    footer p { margin: 0 0 8px; }
+    @media (max-width: 720px) {
+      .boats, .stills { grid-template-columns: 1fr; }
+      .wrap { padding-top: 28px; }
+    }
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <header>
+      <p class="kicker">Adriatic Sea · 1940–45</p>
+      <h1>Adriatic <em>Watch</em></h1>
+      <p class="deck">Three boats. A career from June 1940. Scope, bridge, gun deck, and a chart of the gulf from Venice to the strait.</p>
+    </header>
+
+    <figure>
+      <img src="media/title.jpg" alt="Title screen of Adriatic Watch. A submarine runs on a gold sea at sunset, with New career, Missions, and Ship gallery on the menu.">
+      <figcaption>The title screen.</figcaption>
+    </figure>
+
+    <figure>
+      <video
+        src="media/watch.mp4"
+        poster="media/scope.jpg"
+        controls
+        autoplay
+        muted
+        playsinline
+        preload="metadata">
+        A tour of Adriatic Watch: the title, the ship gallery, Island watch, the exterior, the gun deck, and the chart.
+      </video>
+      <figcaption>Island watch, 16 September 1944. Nautilus, in the Vis passage. About a minute.</figcaption>
+    </figure>
+
+    <h2>The boats</h2>
+    <p class="note">Fictional hulls. Knots, metres, and a simulated clock.</p>
+    <div class="boats">
+      <article>
+        <h3>Petrel</h3>
+        <p>Coastal. Quick in a turn and a dive. 20 knots on the surface, 6 torpedoes.</p>
+      </article>
+      <article>
+        <h3>Nautilus</h3>
+        <p>Patrol. The balanced boat, and the first command. 17 knots, 9 torpedoes.</p>
+      </article>
+      <article>
+        <h3>Atlas</h3>
+        <p>Ocean. More fuel, more battery, more stores. 15 knots, 12 torpedoes.</p>
+      </article>
+    </div>
+
+    <h2>From the patrol</h2>
+    <section class="stills">
+      <figure class="wide">
+        <img src="media/scope.jpg" alt="Panoramic periscope at dawn. Four ships on the horizon, Orione marked at about 1,150 metres, depth 8 metres.">
+        <figcaption>Scope, 8 m. Dawn, fair. Orione, about 1,150 m. 16 September 1944.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/deck.jpg" alt="Gun deck at dawn, looking at a convoy. The escort Vento is spotted. The deck gun is in the foreground.">
+        <figcaption>Gun deck. Vento spotted at 996 m. Open water.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/seas.jpg" alt="Gun deck in heavy rain at dawn, an island ahead, on a survey toward Komiža.">
+        <figcaption>Heavy seas. Survey the passage, 4.5 km from Komiža. 10 June 1940.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/glass.jpg" alt="Round periscope at sunset. A cargo ship sits on the crosshairs at 660 metres, depth 8 metres.">
+        <figcaption>The round glass. Orione at 660 m. Hidden.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/orbit.jpg" alt="Exterior view at dawn. Only the periscope stands above the water, with lights along a distant shore.">
+        <figcaption>Orbit. Scope raised. Lights along the shore.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/stern.jpg" alt="Stern camera underwater, looking at the twin propellers of the submarine at 7 knots.">
+        <figcaption>Stern. Twin screws, 7 knots, 8 m.</figcaption>
+      </figure>
+      <figure>
+        <img src="media/gallery.jpg" alt="Ship gallery showing the cargo steamer Orione, 6,200 tons, beside tanker, liner, and escort.">
+        <figcaption>Ship gallery. Orione, cargo steamer, 6,200 tons.</figcaption>
+      </figure>
+      <figure class="wide">
+        <img src="media/chart.jpg" alt="Chart of the Adriatic from Venice and Trieste to Otranto, Corfu, and Zakynthos, with Nautilus near Hvar.">
+        <figcaption>Chart, all. Venice to Zakynthos. The boat is off Hvar.</figcaption>
+      </figure>
+    </section>
+
+    <footer>
+      <p>A first look at the patrol. It is not open to play from this page.</p>
+      <p>Coastline © OpenStreetMap contributors. Depth © EMODnet Bathymetry, CC BY 4.0. Terrain © DLR and Airbus, provided by Copernicus.</p>
+    </footer>
+  </div>
+</body>
+</html>
