@@ -3,8 +3,8 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Adriatic Watch</title>
-  <meta name="description" content="A look at Adriatic Watch. Three boats, a career from 1940 to 1945, and the Adriatic from Venice to the strait.">
+  <title>Adriatic Watch · WWII submarine simulator</title>
+  <meta name="description" content="Explore Adriatic Watch, a WWII submarine simulator set in the Adriatic Sea. See convoy encounters, ship damage, rescues and battle replays in game footage and screenshots.">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600&family=IBM+Plex+Mono:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
@@ -66,6 +66,26 @@
       color: var(--mut);
       font-size: 15px;
     }
+    nav { display: flex; flex-wrap: wrap; gap: 6px 22px; margin-top: 20px; }
+    nav a { color: var(--gold); font-size: 13px; text-underline-offset: 4px; }
+    nav a:hover, nav a:focus-visible { color: var(--ink); }
+    [id] { scroll-margin-top: 20px; }
+    .story {
+      display: grid;
+      grid-template-columns: 1.16fr 1fr;
+      gap: 32px;
+      align-items: center;
+      padding: 26px 0;
+      border-bottom: 1px solid #ffffff22;
+    }
+    .story:nth-of-type(even) { grid-template-columns: 1fr 1.16fr; }
+    .story:nth-of-type(even) img { order: 1; }
+    .story h3 {
+      font: 600 clamp(26px, 3vw, 36px)/1.07 "Barlow Condensed", "Arial Narrow", sans-serif;
+      margin: 0 0 12px;
+    }
+    .story p { margin: 0; color: #bdcbcc; }
+    .story p + p { margin-top: 12px; }
     figure { margin: 28px 0 0; }
     img, video {
       display: block;
@@ -127,6 +147,8 @@
     }
     footer p { margin: 0 0 8px; }
     @media (max-width: 720px) {
+      .story, .story:nth-of-type(even) { grid-template-columns: 1fr; gap: 16px; }
+      .story:nth-of-type(even) img { order: 0; }
       .boats, .stills { grid-template-columns: 1fr; }
       .wrap { padding-top: 28px; }
     }
@@ -137,7 +159,13 @@
     <header>
       <p class="kicker">Adriatic Sea · 1940–45</p>
       <h1>Adriatic <em>Watch</em></h1>
-      <p class="deck">Three boats. A career from June 1940. Scope, bridge, gun deck, and a chart of the gulf from Venice to the strait.</p>
+      <p class="deck">Command one of three submarines in the Adriatic. Plot a course between islands, listen for propellers and raise the periscope to see who’s crossing your bow. Sail a single mission or start a career in June 1940.</p>
+      <nav aria-label="On this page">
+        <a href="#latest">What’s new</a>
+        <a href="#film">Watch the patrol</a>
+        <a href="#boats">The boats</a>
+        <a href="#gallery">Gallery</a>
+      </nav>
     </header>
 
     <figure>
@@ -145,6 +173,43 @@
       <figcaption>The title screen.</figcaption>
     </figure>
 
+    <section aria-labelledby="latest">
+      <h2 id="latest">What’s new at sea</h2>
+      <article class="story">
+        <img src="media/Escort.webp" width="960" height="507" alt="A destroyer crossing choppy water under a grey sky.">
+        <div>
+          <h3>Two escorts, two jobs</h3>
+          <p>On Advanced and Ultimate, larger convoys can sail with two destroyers. One hunts for you while the other guards the weakest merchant and relays sightings.</p>
+          <p>Disable the lead destroyer and the second can take over. It still has to find you before it can attack.</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="media/Containment.webp" width="640" height="360" loading="lazy" alt="A stream of water arcs across a cargo steamer’s deck into a fire beside a derrick.">
+        <div>
+          <h3>Watch the deck after a hit</h3>
+          <p>A hose stream over the rail means the crew is fighting the fire. If flooding keeps the crew busy, flames can reach another compartment and set off a second explosion.</p>
+          <p>Look closely as a mast gives way. The cargo booms can fall with it, pulling the rigging down across the deck.</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="media/Tanker-breakup.webp" width="960" height="507" loading="lazy" alt="A tanker breaks in two at sunset as its bow and stern rise above the slick.">
+        <div>
+          <h3>Stay for the rescue</h3>
+          <p>After the last ship sinks, you can stay on patrol. Listen for survivors and look for orange lifebelts. Surface within 180 metres of the wreck and slow to 3 knots or less to bring them aboard.</p>
+          <p>Return on a later patrol and you can find the wreck on the seabed, with buckled plates and rust along the hull.</p>
+        </div>
+      </article>
+      <article class="story">
+        <img src="media/Battle-Replay.webp" width="960" height="698" loading="lazy" alt="Battle replay at 36 seconds. Stella is closing from the north as a torpedo reaches Orione.">
+        <div>
+          <h3>When did they spot you?</h3>
+          <p>In this patrol, Stella spotted the submarine eight seconds before the torpedo hit Orione. The first warning came while the shot was still in the water.</p>
+          <p>At debrief, pick an event in Battle replay to jump to that moment. Follow your boat or zoom out to see the whole route, including nearby ships you missed through the scope.</p>
+        </div>
+      </article>
+    </section>
+
+    <h2 id="film">Watch a patrol</h2>
     <figure>
       <video
         src="media/watch.mp4"
@@ -159,24 +224,25 @@
       <figcaption>Island watch, 16 September 1944. Nautilus, in the Vis passage. About a minute.</figcaption>
     </figure>
 
-    <h2>The boats</h2>
-    <p class="note">Fictional hulls. Knots, metres, and a simulated clock.</p>
+    <h2 id="boats">The boats</h2>
+    <p class="note">Three fictional boats. Speeds are shown on the surface and submerged.</p>
     <div class="boats">
       <article>
         <h3>Petrel</h3>
-        <p>Coastal. Quick in a turn and a dive. 20 knots on the surface, 6 torpedoes.</p>
+        <p>Quick to turn and dive. 20 knots on the surface, 10 submerged. Carries 6 torpedoes.</p>
       </article>
       <article>
         <h3>Nautilus</h3>
-        <p>Patrol. The balanced boat, and the first command. 17 knots, 9 torpedoes.</p>
+        <p>A balanced patrol boat. 17 knots on the surface, 9 submerged. Carries 9 torpedoes.</p>
       </article>
       <article>
         <h3>Atlas</h3>
-        <p>Ocean. More fuel, more battery, more stores. 15 knots, 12 torpedoes.</p>
+        <p>The longest endurance. 15 knots on the surface, 8 submerged. Carries 12 torpedoes.</p>
       </article>
     </div>
 
-    <h2>From the patrol</h2>
+    <h2 id="gallery">From the patrol</h2>
+    <p class="note">The ship gallery covers six classes. Learn to tell a coastal freighter from a Liberty ship, an older steamer, a tanker, a passenger liner and a destroyer.</p>
     <section class="stills">
       <figure class="wide">
         <img src="media/scope.jpg" alt="Panoramic periscope at dawn. Four ships on the horizon, Orione marked at about 1,150 metres, depth 8 metres.">
@@ -213,7 +279,7 @@
     </section>
 
     <footer>
-      <p>A first look at the patrol. It is not open to play from this page.</p>
+      <p>This page shows footage and screenshots from Adriatic Watch. The game is not playable here.</p>
       <p>Coastline © OpenStreetMap contributors. Depth © EMODnet Bathymetry, CC BY 4.0. Terrain © DLR and Airbus, provided by Copernicus.</p>
     </footer>
   </div>
