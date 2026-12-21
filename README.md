@@ -1,4 +1,4 @@
-# Adriatic Watch
+# Eternal Patrol: Adriatic
 
 A look at the patrol: the title, the glass, the gun deck, the exterior, and the chart of the gulf.
 
